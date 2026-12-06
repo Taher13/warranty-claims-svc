@@ -1,0 +1,16 @@
+{
+  "repo_notes": [
+    {
+      "content": "Fictional demo service (synthetic data, WMI ZZZ VINs). warranty-claims-svc receives and decides warranty claims and serves DTC snapshot / service-visit logs from var/logs/<VIN>/. Owned by Warranty Systems (#warranty-systems). Java 17 + Spring Boot 3; claims in demo.fleet.warranty.claims, logs in demo.fleet.warranty.logs, controllers in demo.fleet.warranty.web. Fleet inventory and the remediation process live in the Taher13/security-remediation control repo."
+    }
+  ],
+  "pages": [
+    {
+      "title": "What this service does and who calls it",
+      "purpose": "Explain the claim lifecycle (SUBMITTED, APPROVED, REJECTED, mileage limit), every endpoint, where data and logs live, and which clients call it (dealer service portal, warranty analysts, service-portal-bff), so a reviewer unfamiliar with the repo can judge a change.",
+      "page_notes": [
+        {"content": "Callers (fictional): service-portal-bff submits claims for dealers; warranty analysts decide them; dealer tooling downloads the attached diagnostic logs."}
+      ]
+    }
+  ]
+}

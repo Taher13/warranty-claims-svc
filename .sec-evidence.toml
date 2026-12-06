@@ -1,0 +1,8 @@
+language = "java"
+setup = "mvn -B -q -DskipTests dependency:go-offline"
+security_dir = "src/test/java/demo/fleet/warranty/security"
+characterization_dir = "src/test/java/demo/fleet/warranty/characterization"
+target_style = "java-classes"
+security_cmd = "mvn -B -q test -Dsurefire.failIfNoSpecifiedTests=false -Dtest={targets}"
+characterization_cmd = "mvn -B -q test -Dsurefire.failIfNoSpecifiedTests=false -Dtest=demo.fleet.warranty.characterization.**"
+full_test_cmd = "mvn -B -q test"
